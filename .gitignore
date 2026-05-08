@@ -1,0 +1,8 @@
+.DS_Store
+*.json
+*.pyc
+*.png
+*.csv
+*.txt
+*.zip
+
